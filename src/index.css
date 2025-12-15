@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #050505;
+  --color-surface: #121212;
+  --color-electric-lime: #CCFF00;
+  --color-cyber-violet: #8A2BE2;
+  --color-grey-400: #9CA3AF;
+}
+
+@layer base {
+  :root {
+    --canvas: #050505;
+    --surface: #121212;
+    --electric-lime: #CCFF00;
+    --cyber-violet: #8A2BE2;
+    --grey-400: #9CA3AF;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--canvas);
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--electric-lime);
+    color: var(--canvas);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--surface);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--cyber-violet);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--electric-lime);
+  }
+}
